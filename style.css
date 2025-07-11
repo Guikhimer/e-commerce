@@ -5,4 +5,22 @@
 .container-header{
     display: flex;
     gap: 200px;
+    border: 50px solid wheat;
+}
+.pesquisa{
+    position: absolute;
+    top: 25px;
+    left: 150px;
+    width: 624px;
+    height: 40px;
+    border-radius: 50px;
+    padding: 10px;
+}
+.icone{
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 7vmax;
+    width: 15vmin;
+    background-color: #E85629;
 }
