@@ -1,0 +1,8 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.container-header{
+    display: flex;
+    gap: 200px;
+}
